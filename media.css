@@ -1,0 +1,30 @@
+/* Tablet */
+@media (max-width: 1024px) {
+    .box {
+        width: 50%;
+        flex-basis: 50%;
+    }
+
+    #search {
+        width: 300px;
+        font-size: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .box {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .row {
+        justify-content: center;
+    }
+
+    #search {
+        width: 90%;
+        font-size: 18px;
+        padding: 8px 15px;
+    }
+}
